@@ -1,0 +1,2 @@
+1.0
+https://github.com/jannik422/portatus-scanner/releases/download/v1.0/PortatusScanner.exe
