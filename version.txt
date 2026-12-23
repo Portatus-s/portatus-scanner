@@ -1,2 +1,2 @@
-1.6
-https://github.com/Portatus-s/portatus-scanner/releases/download/v1.6/PortatusScanner.exe
+1.7
+https://github.com/Portatus-s/portatus-scanner/releases/download/v1.7/PortatusScanner.exe
