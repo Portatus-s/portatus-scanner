@@ -1,3 +1,3 @@
 1.7.3
 https://github.com/Portatus-s/portatus-scanner/releases/download/v1.7.3/PortatusScanner.exe
-5ea17f13732d399ba4fc6fb70eedea93b195fbc063985a8731ae160a0e61907b
+d196ef09ea29feedcdfec9fe26d750dfd8ab2270ae1c4f59bc598c8ebf091c73
