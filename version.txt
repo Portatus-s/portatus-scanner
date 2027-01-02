@@ -1,3 +1,3 @@
-1.7.8
-https://github.com/Portatus-s/portatus-scanner/releases/download/v1.7.8/PortatusScanner.exe
-5ca21e92d6fd6487e1eaf6b00de6c1bb369faa4fe8064149255dc228b8bfe468
+1.7.9
+https://github.com/Portatus-s/portatus-scanner/releases/download/v1.7.9/PortatusScanner.exe
+27843af4d54b252c7f91133b57c479773e439597b6616fc19b5957ff895a1800
